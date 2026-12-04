@@ -2,7 +2,7 @@
  
 **Backend-focused CS student at BIT Durg · Seeking Summer 2027 SWE internships**
  
-B.Tech CST (Lateral Entry, 4th sem) at BIT Durg, with a Diploma in CSE (CGPA 8.85). I build backend systems, design databases, and care about code that is easy to maintain. Google Student Ambassador 2026.
+B.Tech CST (Lateral Entry, 5th sem) at BIT Durg, with a Diploma in CSE (CGPA 8.85). I build backend systems, design databases, and care about code that is easy to maintain. Google Student Ambassador 2026.
  
 Trained in AI/ML at IIIT Naya Raipur, and took part in a cybersecurity bootcamp at IIT Bhilai and a competitive Stellar blockchain bootcamp.
  
